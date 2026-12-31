@@ -1,0 +1,47 @@
+m,n,lower,upper,status,lower_author,upper_author,date,source,level,notes
+8,24,97,97,exact,Balázs Borsik,Aaron Dunbar,2025/2026-11-23,"Borsik table 2025 (lower); Dunbar ledger R23 MASTER_TABLE_R23.csv (upper/exact)",confirmed,"Independently confirmed by Brierley et al. 2026-12-19 (Zenodo 10.5281/zenodo.25402442)"
+9,24,106,106,exact,Balázs Borsik,Aaron Dunbar,2025/2026-11-23,"Borsik table 2025 (lower); Dunbar ledger R23 (upper/exact)",confirmed,"Independently confirmed by Brierley et al. 2026-12-19"
+11,24,127,127,exact,,Aaron Dunbar,2026-11-23,Dunbar ledger R23,claimed,Exact in R23; lower author not recorded in audit
+11,25,130,130,exact,,Aaron Dunbar,2026-11-23,Dunbar ledger R23,claimed,
+11,26,133,134,open,,,2026-11-23,Dunbar ledger R23,claimed,"Exclusion of 135 complete per audit; gap 1"
+12,19,114,114,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,"z(12,n)=6n for 18<=n<=22"
+12,20,120,120,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+12,21,126,126,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+12,22,132,132,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+12,24,138,138,exact,,Aaron Dunbar,2026-11-23,Dunbar ledger R23,claimed,
+12,25,141,141,exact,,Aaron Dunbar,2026-11-23,Dunbar ledger R23,claimed,
+12,26,144,146,open,,,2026-11-23,Dunbar ledger R23,claimed,
+12,27,148,149,open,,,2026-11-23,Dunbar ledger R23,claimed,Gap 1
+12,28,152,153,open,,,2026-11-23,Dunbar ledger R23,claimed,Gap 1
+13,18,116,116,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+13,19,120,120,exact,Joao Amaro,Oleg Fedorenko,2026-10-25,"Amaro repo (lower 120, Oct 2026); Fedorenko Zenodo 10.5281/zenodo.23637633 (upper 120)",confirmed,"Second proof Iordanis Zenodo 24514126; confirmed Brierley et al. 2026-12-19"
+13,20,125,125,exact,Joao Amaro,Joao Amaro,2026-10-25,github.com/joaoamaro70/zarankiewicz,claimed,"Orderly generation; pruning uses Afrasyab z(12,19)/z(12,20)"
+13,21,131,131,exact,Joao Amaro,Joao Amaro,2026-10-25,github.com/joaoamaro70/zarankiewicz,claimed,
+13,22,137,137,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+13,23,140,143,open,Joao Amaro,,2026-10-25/2026-11-23,"Amaro repo (lower 140); Dunbar ledger R23 interval 140-143; Lean frontier table 2026-11-30 confirms 140/143",claimed,Lower bound record is Amaro's per audit
+13,24,145,149,open,,,2026-11-23,Dunbar ledger R23,claimed,
+14,17,118,118,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+14,18,124,124,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+14,19,128,128,exact,,Kenny Choi / Stylianos Iordanis,2026-11-30/2026-12,"Choi Zenodo 24666330; Iordanis Zenodo 25012811/25089051 (SAT+LRAT)",automatic,"Checker caveat: part of Iordanis certificates checked with lrat-check version with known bug (found by Fedorenko)"
+14,20,131,134,open,,,2026-11-23,Dunbar ledger R23,claimed,"Upper 134 is deletion propagation per audit; Lean table upper 136 is worse"
+14,23,,151,open,,carlosmtravis182-sketch,2026-11-30,github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4,formal,"Lean 4 kernel-certified upper; lower not recorded in audit excerpt (Amaro lower 146 per audit table)"
+15,17,126,126,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+15,18,132,132,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
+15,19,136,136,exact,,Stylianos Iordanis,2026-12,"Iordanis Zenodo 25012811/25089051 (SAT+LRAT, ~5100 CPU-hours)",automatic,"Checker caveat as for (14,19)"
+15,20,139,142,open,Joao Amaro,Stylianos Iordanis,2026-10-25/2026-12,"Amaro repo (lower 139); Iordanis upper 142 Zenodo 25012811/25089051",claimed,
+15,21,,149,open,,carlosmtravis182-sketch / Stylianos Iordanis,2026-11-30/2026-12,"Lean frontier table upper 149; Iordanis deletion upper 149",formal,
+15,22,,155,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+15,23,,160,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+16,17,132,132,exact,Jiuzeng Wei / Aaron Dunbar,Jiuzeng Wei,2026-11-26,"Wei Zenodo 10.5281/zenodo.24553293; Dunbar R23",claimed,
+16,18,137,137,exact,Jiuzeng Wei,Jiuzeng Wei,2026-11-26,Wei Zenodo 10.5281/zenodo.24553293,claimed,
+16,19,142,144,open,,,2026-11-23,"Dunbar ledger R23 interval 142-144",claimed,"Wei reportedly upper 143: NOT VERIFIED per audit; Iordanis upper 145"
+16,22,,163,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+16,23,,168,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+17,17,138,138,exact,Jason Davies,Jason Davies,2026-11-27,"Davies Hexagon 2611.01224v1; Dunbar chain",claimed,
+17,18,143,143,exact,Jason Davies / Aaron Dunbar,Jason Davies / Aaron Dunbar,2026-11-20/2026-11-27,"Dunbar ledger 2026-11-20 chain; Davies squares",claimed,"Base cell for deletion example z(17,19)<=floor(19*143/18)=150"
+17,19,150,150,exact,Aaron Dunbar,Aaron Dunbar,2026-11-20,"Dunbar ledger MASTER_TABLE_20261120 (deletion from 17x18=143)",confirmed,"Witness + confirmation Brierley et al. 2026-12-19, Zenodo 10.5281/zenodo.25402442"
+17,20,154,157,open,,,2026-11-23,Dunbar ledger R23,claimed,
+18,18,150,150,exact,Jason Davies,Jason Davies,2026-11-27,Davies squares; Dunbar ledger 2026-11-20,claimed,
+18,20,162,163,open,,Jason Davies,2026-12,"Davies github.com/jasondavies/zarankiewicz-numbers interval 162-163 (Dunbar R23 had 162-166)",claimed,Gap 1; Davies active on this cell per audit
+23,24,230,230,exact,Jason Davies,Jason Davies,2026-12,github.com/jasondavies/zarankiewicz-numbers,claimed,
+24,24,240,240,exact,Jason Davies,Jason Davies,2026-12,github.com/jasondavies/zarankiewicz-numbers,claimed,
