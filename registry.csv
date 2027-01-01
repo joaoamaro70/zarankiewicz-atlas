@@ -24,19 +24,19 @@ m,n,lower,upper,status,lower_author,upper_author,date,source,level,notes
 14,18,124,124,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
 14,19,128,128,exact,,Kenny Choi / Stylianos Iordanis,2026-11-30/2026-12,"Choi Zenodo 24666330; Iordanis Zenodo 25012811/25089051 (SAT+LRAT)",automatic,"Checker caveat: part of Iordanis certificates checked with lrat-check version with known bug (found by Fedorenko)"
 14,20,131,134,open,,,2026-11-23,Dunbar ledger R23,claimed,"Upper 134 is deletion propagation per audit; Lean table upper 136 is worse"
-14,23,,151,open,,carlosmtravis182-sketch,2026-11-30,github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4,formal,"Lean 4 kernel-certified upper; lower not recorded in audit excerpt (Amaro lower 146 per audit table)"
+14,23,146,151,open,Joao Amaro,carlosmtravis182-sketch,2026-10-25/2026-11-30,"Amaro repo (lower 146, Oct 2026); github.com/carlosmtravis182-sketch/zarankiewicz-extremal-lean4 (upper)",formal,Lean 4 kernel-certified upper
 15,17,126,126,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
 15,18,132,132,exact,Koyar Afrasyab,Koyar Afrasyab,2026-08,arXiv:2608.08154,automatic,
 15,19,136,136,exact,,Stylianos Iordanis,2026-12,"Iordanis Zenodo 25012811/25089051 (SAT+LRAT, ~5100 CPU-hours)",automatic,"Checker caveat as for (14,19)"
 15,20,139,142,open,Joao Amaro,Stylianos Iordanis,2026-10-25/2026-12,"Amaro repo (lower 139); Iordanis upper 142 Zenodo 25012811/25089051",claimed,
-15,21,,149,open,,carlosmtravis182-sketch / Stylianos Iordanis,2026-11-30/2026-12,"Lean frontier table upper 149; Iordanis deletion upper 149",formal,
-15,22,,155,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
-15,23,,160,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+15,21,144,149,open,Joao Amaro,carlosmtravis182-sketch / Stylianos Iordanis,2026-10-25/2026-11-30/2026-12,"Amaro repo (lower 144, Oct 2026); Lean frontier table upper 149; Iordanis deletion upper 149",formal,
+15,22,150,155,open,Joao Amaro,carlosmtravis182-sketch,2026-10-25/2026-11-30,"Amaro repo (lower 150, Oct 2026); Lean frontier table (upper)",formal,
+15,23,156,160,open,Joao Amaro,carlosmtravis182-sketch,2026-10-25/2026-11-30,"Amaro repo (lower 156, Oct 2026); Lean frontier table (upper)",formal,
 16,17,132,132,exact,Jiuzeng Wei / Aaron Dunbar,Jiuzeng Wei,2026-11-26,"Wei Zenodo 10.5281/zenodo.24553293; Dunbar R23",claimed,
 16,18,137,137,exact,Jiuzeng Wei,Jiuzeng Wei,2026-11-26,Wei Zenodo 10.5281/zenodo.24553293,claimed,
 16,19,142,144,open,,,2026-11-23,"Dunbar ledger R23 interval 142-144",claimed,"Wei reportedly upper 143: NOT VERIFIED per audit; Iordanis upper 145"
-16,22,,163,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
-16,23,,168,open,,carlosmtravis182-sketch,2026-11-30,Lean frontier table,formal,
+16,22,158,163,open,Joao Amaro,carlosmtravis182-sketch,2026-10-25/2026-11-30,"Amaro repo (lower 158, Oct 2026); Lean frontier table (upper)",formal,
+16,23,163,168,open,Joao Amaro,carlosmtravis182-sketch,2026-10-25/2026-11-30,"Amaro repo (lower 163, Oct 2026); Lean frontier table (upper)",formal,
 17,17,138,138,exact,Jason Davies,Jason Davies,2026-11-27,"Davies Hexagon 2611.01224v1; Dunbar chain",claimed,
 17,18,143,143,exact,Jason Davies / Aaron Dunbar,Jason Davies / Aaron Dunbar,2026-11-20/2026-11-27,"Dunbar ledger 2026-11-20 chain; Davies squares",claimed,"Base cell for deletion example z(17,19)<=floor(19*143/18)=150"
 17,19,150,150,exact,Aaron Dunbar,Aaron Dunbar,2026-11-20,"Dunbar ledger MASTER_TABLE_20261120 (deletion from 17x18=143)",confirmed,"Witness + confirmation Brierley et al. 2026-12-19, Zenodo 10.5281/zenodo.25402442"
