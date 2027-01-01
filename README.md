@@ -15,12 +15,13 @@ confirmations. This repository is that record: anyone submits by PR, the
 machine checks what is checkable, and credit is recorded with the merge
 timestamp and the submission hash.
 
-> Status: skeleton prepared locally for review. Nothing has been published
-> or merged yet. Whether this lives in a folder of
-> [joaoamaro70/zarankiewicz](https://github.com/joaoamaro70/zarankiewicz) or
-> in a new neutral repository under the same account is an open decision —
-> see [INTEGRACAO.md](INTEGRACAO.md) for both paths. The contribution flow
-> below is identical either way.
+> Status: live as the neutral repository
+> [joaoamaro70/zarankiewicz-atlas](https://github.com/joaoamaro70/zarankiewicz-atlas),
+> seeded with the known frontier cells and their credit. Contributions are
+> open by pull request, checked by `checker.py`. The CI workflows and the
+> published aggregator page are still being switched on by the maintainer;
+> until then, run the checker locally (step 2 below) — it is the same check
+> CI will run.
 
 ## How to contribute a result
 
@@ -31,17 +32,18 @@ timestamp and the submission hash.
    in [`examples/`](examples/).
 2. Run the checker locally before opening the PR:
    `python3 checker.py submissions/your-file.json`
-3. Open the pull request. CI
-   ([`.github/workflows/check-submission.yml`](.github/workflows/check-submission.yml))
-   runs the same checker on the submission files your PR touches.
-   **An invalid submission fails the PR.**
+3. Open the pull request. Once the maintainer enables it, CI
+   (`.github/workflows/check-submission.yml`) runs the same checker on the
+   submission files your PR touches, and **an invalid submission fails the
+   PR**. Until then, the local run in step 2 is the check that counts.
 4. **Merge = accepted and published.** The merge timestamp is the
    publication timestamp for priority purposes, and the merged file (with
    the matrix/certificate hash the checker prints) is the record. No extra
    registration step, no queue beyond review.
-5. After merge, the aggregator page is regenerated automatically from
-   `registry.csv` + `submissions/*.json` by `build_table.py`, and your
-   result appears in the table and in the accepted-submissions list.
+5. After merge, your result is in the registry; the aggregator page
+   (regenerated from `registry.csv` + `submissions/*.json` by
+   `build_table.py`) shows it in the table and in the
+   accepted-submissions list once page publishing is enabled.
 
 Maintainers review PRs only for format, source and declared level; what the
 checker approves needs no human judgement.
@@ -125,9 +127,6 @@ INTEGRACAO.md                 the two hosting paths and file mapping
 
 ## Open decisions
 
-- Host repository: folder in `joaoamaro70/zarankiewicz` vs. new neutral
-  repository (e.g. `zarankiewicz-registry`) — see
-  [INTEGRACAO.md](INTEGRACAO.md).
-- Page name/title and whether GitHub Pages is enabled.
-- License for code and registry data (the Amaro repository still has no
-  LICENSE; without one, third parties cannot safely reuse the code).
+- License for code and registry data (neither this repository nor
+  `joaoamaro70/zarankiewicz` declares one yet; without one, third parties
+  cannot safely reuse the code).
