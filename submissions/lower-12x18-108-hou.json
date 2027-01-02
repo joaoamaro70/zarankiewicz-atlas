@@ -1,0 +1,24 @@
+{
+  "kind": "lower_bound",
+  "m": 12,
+  "n": 18,
+  "value": 108,
+  "author": "Shengteng Hou",
+  "date": "2026-10-24",
+  "source": "https://github.com/shengtenghou4-star/zarankiewicz-exact-verification/blob/006550ed054f0dac8119856253f02f43d43eaaae/results/z1218_exact/witnesses/WITNESS_108.txt",
+  "method": "Explicit witness from arXiv:2608.08549. The date is the first Git commit date for this artifact in the linked repository. Submitted as corroborating evidence only. No priority claim.",
+  "matrix": [
+    "101110101000011001",
+    "110111010010100000",
+    "100001001001101111",
+    "111010110101000011",
+    "011000100011001100",
+    "010011000101111001",
+    "111100000110111110",
+    "000111101110001010",
+    "100001111111010100",
+    "010101110000010111",
+    "001100011100100101",
+    "001010011011110010"
+  ]
+}
